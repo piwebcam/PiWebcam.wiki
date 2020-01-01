@@ -1,3 +1,3 @@
-LAST_VERSION="1.2"
-LAST_VERSION_PUBLISHED="Thu, 01 Nov 2018 14:15:15 UT"
-LAST_VERSION_LINK="https://sourceforge.net/projects/piwebcam/files/v1.2/PiWebcam_v1.2.zip/download"
+LAST_VERSION="1.3"
+LAST_VERSION_PUBLISHED="Wed, 01 Jan 2020 14:15:15 UT"
+LAST_VERSION_LINK="https://github.com/piwebcam/PiWebcam/releases/download/v1.3/PiWebcam_v1.3.zip"
