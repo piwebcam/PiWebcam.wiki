@@ -21,6 +21,7 @@ Item  | Cost | Link
 ------  | ------| ------ 
 Raspberry Pi Zero W  | $20 | https://www.aliexpress.com/item/-/32836672820.html
 Waterproof Camera Housing  | $7 | https://www.aliexpress.com/item/CCTV-Camera-Housing-Outdoor-Bullet-Camera-s-Case-Shell-Whit-for-Security-CCTV-IR-IP-Camera/32844215710.html
+https://www.aliexpress.com/item/32889621325.html
 16GB SD Card | $5 | https://www.aliexpress.com/item/Original-SanDisk-80mb-s-class-10-128gb-64gb-32gb-16gb-Ultra-memory-TF-micro-SD-Card/32689968307.html
 IR Cut Double Filter | $1 | https://www.aliexpress.com/item/HD-MP-IR-CUT-filter-M12-0-5-lens-mount-double-filter-switcher-for-cctv-camera/32793880567.html
 12v - 5v buck regulator | $1 | https://www.aliexpress.com/item/Ultra-small-LM2596-power-supply-module-DC-DC-BUCK-3A-adjustable-buck-module-regulator-ultra-LM2596S/32440888820.html
